@@ -1,0 +1,253 @@
+{
+  "main": {
+    "id": "4676dd5d65123036",
+    "type": "split",
+    "children": [
+      {
+        "id": "aae1032bc65bc2e6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9787b63b13f3fe3b",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b3cba27ab823a558",
+    "type": "split",
+    "children": [
+      {
+        "id": "0694111d6ae4d09c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d704b3ec8046b70",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "3b6165e145cecf40",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "0abeccc27ec08f24",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 292.5004348754883
+  },
+  "right": {
+    "id": "6e3f0fd8600093f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "dc79f168c933726c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc58ff3d879975b0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "🟩 Android Studio/🔎 Android Studio Navigation.canvas",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 🔎 Android Studio Navigation"
+            }
+          },
+          {
+            "id": "89330cd6150de8dd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Life/My Reality Map.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из My Reality Map"
+            }
+          },
+          {
+            "id": "03ec9a3d1d49dbaa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "231b76d9100dcd80",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
+            }
+          },
+          {
+            "id": "ee450c69085b7930",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "❤️ Life/🎉 Fun/🎬 Anime.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура 🎬 Anime"
+            }
+          },
+          {
+            "id": "554fc6ba1af5bc0f",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "git-view"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "bases:Создать новую базу": false,
+      "canvas:Создать новый холст": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-kanban:Создать новую доску": false,
+      "templater-obsidian:Templater": false,
+      "simple-password:Vault is locked": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "9787b63b13f3fe3b",
+  "lastOpenFiles": [
+    "🖥️ Programming/📁 Languages/🟪 Kotlin/🧩 Frameworks/📘 JavaFX Base.md",
+    "🖥️ Programming/📁 Languages/🌐 Web/🟧 HTML/💻  Code/📘 HTML Base.md",
+    "🖥️ Programming/📁 Languages/💾 Assembler/💻 Code.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧰 Project & build/Source files.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧰 Project & build/Linking.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧰 Project & build/Headers.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧰 Project & build/Compilation.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧰 Project & build/Debugging.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧰 Project & build/CMake.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧬 Advanced language/Templates.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧬 Advanced language/Namespaces.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧬 Advanced language/Lambda functions.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧬 Advanced language/Move semantics.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧬 Advanced language/Exceptions.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧬 Advanced language/Casting.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧬 Advanced language/const; constexpr.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🧩 Frameworks/Code.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/📚 STL/array.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/📚 STL/map.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/📚 STL/queue; stac; deque.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/📚 STL/string.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/📚 STL/vector.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/📚 STL/iterators.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/📚 STL/algorithms.md",
+    "🖥️ Programming/📁 Languages/🖥️ C++/📚 STL/set.md",
+    "🖥️ Programming/📁 Languages/📟 C/🏗 Data structures/Enums.md",
+    "🖥️ Programming/📁 Android/🟩 Android Studio/🔎 XML Navigation.canvas",
+    "🖥️ Programming/📁 Android/🟩 Android Studio/🔎 Android Studio Navigation.canvas",
+    "🖥️ Programming/🛠️ Development Tools/🔷 Arch Linux/🗺️ Arch Linux Navigation.canvas",
+    "🖥️ Programming/🛠️ Development Tools/🔷 Arch Linux/📜 Arch Linux Setup/📋 Instructions.canvas",
+    "🖥️ Programming/🛠️ Development Tools/🧰 Toolset Map.canvas",
+    "❤️ Life/🧠 Mindspace/🧬 My Reality Map.canvas",
+    "📐  Scheme.canvas",
+    "🖥️ Programming/📚 Electrical Laws/📑 Navigation Panel.canvas",
+    "🖥️ Programming/🔧 Embeddium/📖 Projects/📁 Arduino",
+    "🖥️ Programming/🔧 Embeddium/📖 Projects/📁 ESP32",
+    "🖥️ Programming/🔧 Embeddium/📖 Projects/📁 STM32",
+    "🖥️ Programming/🔧 Embeddium/📦 Components Database/📁 Sensors",
+    "🖥️ Programming/🔧 Embeddium/📦 Components Database/📁 Regulators",
+    "🖥️ Programming/🔧 Embeddium/📦 Components Database/📁 MOSFET",
+    "🖥️ Programming/🔧 Embeddium/📦 Components Database/📁 Resistors",
+    "🖥️ Programming/🔧 Embeddium/🦀 Embedded Software/📁 RTOS",
+    "🖥️ Programming/🔧 Embeddium/🦀 Embedded Software/📁 Rust",
+    "🖥️ Programming/🔧 Embeddium/🦀 Embedded Software/📁 C++",
+    "🖥️ Programming/🔧 Embeddium/🧩 Knowledge Map.canvas",
+    "🖥️ Programming/📁 Languages/🖥️ C++/🔎 C++ Navigation.canvas",
+    "Settings/Images/S-16.png",
+    "Settings/Images/S-18.png",
+    "Settings/Images/S-36.png",
+    "Settings/Images/S-35.png",
+    "Settings/Images/S-34.png",
+    "Settings/Images/S-33.png",
+    "Settings/Images/S-32.png",
+    "Settings/Images/S-31.png",
+    "Settings/Images/S-30.png",
+    "Settings/Images/S-29.png"
+  ]
+}

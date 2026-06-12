@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"55ca52d88de855e2","type":"text","text":"Start","x":160,"y":-6,"width":145,"height":60,"color":"1"},
+		{"id":"287ef3333233c70e","type":"text","text":"Rule","x":580,"y":400,"width":121,"height":60,"color":"2"},
+		{"id":"8c31bd7c44e894b7","type":"text","text":"Code","x":580,"y":-360,"width":141,"height":60,"color":"2"},
+		{"id":"51c5f93e81427148","type":"text","text":"XML","x":920,"y":-360,"width":123,"height":60,"color":"3"},
+		{"id":"183d350e691577f8","type":"text","text":"**Связано с [[🔎 XML Navigation.canvas|🔎 XML Navigation]]**","x":-527,"y":-6,"width":487,"height":60,"color":"1"}
+	],
+	"edges":[
+		{"id":"db8dd35504906c5d","fromNode":"183d350e691577f8","fromSide":"right","toNode":"55ca52d88de855e2","toSide":"left","color":"1"},
+		{"id":"c5512729da323e7c","fromNode":"55ca52d88de855e2","fromSide":"right","toNode":"8c31bd7c44e894b7","toSide":"left","toEnd":"none","color":"1"},
+		{"id":"c0c8884d64641ebc","fromNode":"55ca52d88de855e2","fromSide":"right","toNode":"287ef3333233c70e","toSide":"left","toEnd":"none","color":"1"},
+		{"id":"46f129e1b46fe9e8","fromNode":"8c31bd7c44e894b7","fromSide":"right","toNode":"51c5f93e81427148","toSide":"left","toEnd":"none","color":"2"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
